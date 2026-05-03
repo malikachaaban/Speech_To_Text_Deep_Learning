@@ -1,4 +1,4 @@
-Speech-to-Text & Audio Analysis Pipeline
+#Speech-to-Text & Audio Analysis Pipeline#
 Overview
 
 This project focuses on processing and analyzing audio data for speech-related tasks. It demonstrates how to load audio files, extract meaningful features, and prepare data for speech-to-text (STT) or machine learning applications.
